@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"/>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold d-flex align-items-center" href="#">
+                <img src="logo.png" alt="" class="rounded-circle me-2" width="50" height="50">
+                SMK DIGITAL
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html#mengapa-kami">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#visimisi">Visi Misi</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#jurusan">Jurusan</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tugas_2.html#tabel">Data Siswa</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle btn btn-dark text-white px-3 ms-lg-2" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Jurusan
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="pplg.html">PPLG</a></li>
+                            <li><a class="dropdown-item" href="tjkt.html">TJKT</a></li>
+                            <li><a class="dropdown-item" href="kuliner.html">Kuliner</a></li>
+                            <li><a class="dropdown-item" href="busana.html">Busana</a></li>
+                            <li><a class="dropdown-item" href="otomotif.html">Otomotif</a></li> <hr>
+                             <li><a class="dropdown-item" href="index.html#jurusan">Lihat Semua</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f2f4f7;
+color:#333;
+}
+
+/* NAVBAR */
+
+.navbar{
+background:#1f2933;
+color:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 80px;
+height :20px;
+}
+
+.navbar h2{
+font-size:20px;
+}
+
+.navbar ul{
+display:flex;
+gap:30px;
+list-style:none;
+}
+.hero{
+background:linear-gradient(rgba(0,80,200,0.8),rgba(0,80,200,0.8)),
+url('https://images.unsplash.com/photo-1518770660439-4636190af475');
+background-size:cover;
+background-position:center;
+text-align:center;
+padding:100px 100px;
+color:white;
+}
+
+.hero h1{
+font-size:40px;
+font-weight:700;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:16px;
+max-width:700px;
+margin:auto;
+}
+
+/* LAYOUT */
+
+.container{
+display:flex;
+gap:30px;
+padding:40px 80px;
+}
+
+.left{
+flex:2;
+}
+
+.right{
+flex:1;
+}
+
+/* CARD */
+
+.card{
+background:white;
+border-radius:12px;
+padding:30px;
+box-shadow:0 4px 10px rgba(0,0,0,0.05);
+margin-bottom:25px;
+}
+
+.card h2{
+margin-bottom:15px;
+}
+
+/* SKILL */
+
+.skills{
+display:flex;
+gap:40px;
+margin-top:20px;
+}
+
+.skill{
+display:flex;
+gap:15px;
+align-items:flex-start;
+}
+
+.icon{
+width:40px;
+height:40px;
+background:#e8f0ff;
+border-radius:10px;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:20px;
+}
+
+/* LIST */
+
+.list{
+margin-top:20px;
+}
+
+.list-item{
+display:flex;
+justify-content:space-between;
+padding:12px 0;
+border-bottom:1px solid #eee;
+font-size:14px;
+}
+
+.badge{
+background:#e6f0ff;
+color:#0b5cff;
+padding:3px 10px;
+border-radius:20px;
+font-size:12px;
+}
+
+/* STATUS CARD */
+
+.status-title{
+background:#2c2f33;
+color:white;
+padding:15px;
+border-radius:10px 10px 0 0;
+font-weight:600;
+text-align:center;
+}
+
+.status-box{
+background:white;
+border-radius:0 0 10px 10px;
+padding:20px;
+box-shadow:0 4px 10px rgba(0,0,0,0.05);
+margin-bottom:20px;
+}
+
+.progress{
+background:#e5e7eb;
+height:8px;
+border-radius:10px;
+overflow:hidden;
+margin:10px 0 20px;
+}
+
+.progress-bar{
+width:90%;
+height:100%;
+background:linear-gradient(90deg,#3b82f6,#2563eb);
+}
+
+.btn{
+display:block;
+text-align:center;
+padding:10px;
+border-radius:6px;
+text-decoration:none;
+margin-bottom:10px;
+font-size:14px;
+}
+
+.btn-primary{
+background:#2563eb;
+color:white;
+}
+
+.btn-secondary{
+background:#eee;
+color:#555;
+}
+
+/* TESTIMONI */
+
+.testimoni img{
+width:100%;
+border-radius:10px;
+margin-bottom:10px;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:20px;
+background:#1f2933;
+color:white;
+font-size:14px;
+}
+
+</style>
+</head>
+<body>
+<div class="hero">
+<h1>PENGEMBANGAN PERANGKAT LUNAK DAN GIM</h1>
+<p>Jurusan yang membekali peserta didik dengan pengetahuan, keterampilan, dan sikap unggul agar siap menjadi tenaga kompeten di bidang rekayasa perangkat lunak.</p>
+</div>
+
+<!-- CONTENT -->
+
+<div class="container">
+
+<!-- LEFT -->
+
+<div class="left">
+
+<div class="card">
+
+<h2>Membangun Masa Depan Melalui Kode</h2>
+
+<p>
+Rekayasa Perangkat Lunak (RPL) / PPLG merupakan program keahlian yang mempelajari proses pembuatan perangkat lunak secara lengkap, mulai dari analisis kebutuhan pengguna, perancangan sistem, pemrograman, pengujian, hingga pemeliharaan aplikasi setelah digunakan.
+</p>
+
+<div class="skills">
+
+<div class="skill">
+<div class="icon">💻</div>
+<div>
+<b>Web Dev</b>
+<p>Menguasai Frontend (React) & Backend (NodeJS/PHP).</p>
+</div>
+</div>
+
+<div class="skill">
+<div class="icon">🎮</div>
+<div>
+<b>Game Dev</b>
+<p>Pembuatan aset 2D/3D dan mekanik gim menggunakan Unity.</p>
+</div>
+</div>
+
+</div>
+
+<hr style="margin:25px 0">
+
+<h3>Fasilitas Unggulan</h3>
+
+<div class="list">
+
+<div class="list-item">
+<span>Laboratorium Komputer</span>
+<span class="badge">2 Lab</span>
+</div>
+
+<div class="list-item">
+<span>Akses High Speed Internet</span>
+<span class="badge">Full WiFi</span>
+</div>
+
+<div class="list-item">
+<span>Sertifikasi Industri (Oracle/Microsoft)</span>
+<span class="badge">Voucher Tersedia</span>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- RIGHT -->
+
+<div class="right">
+
+<div class="status-title">Status Pendaftaran</div>
+
+<div class="status-box">
+
+<p>Kuota Terisi <b style="float:right">90%</b></p>
+
+<div class="progress">
+<div class="progress-bar"></div>
+</div>
+
+<a class="btn btn-primary" href="#">DAFTAR SEKARANG</a>
+<a class="btn btn-secondary" href="#">← Kembali</a>
+
+</div>
+
+<div class="card testimoni">
+
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f">
+
+<p>
+"Belajar di PPLG SMK Digital membuka wawasan saya tentang dunia startup teknologi."
+</p>
+
+<b>- Ahmad, Alumni 2024</b>
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+© 2026 SMK DIGITAL. Seluruh Hak Cipta Dilindungi.
+</footer>
+
+</body>
+</html>
